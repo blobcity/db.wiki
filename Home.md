@@ -1,9 +1,9 @@
 BlobCity is an Open Source Multi-Model Database. We strive to have an All-in-One Database that caters to the widest of application requirements. We do so by offering options of in-memory and disk storage, along with striving to support the widest formats of data storage including JSON, XML, CSV, SQL, PDF, Word, Excel, Plaintext, Log and several others. 
 
 # Contribute
-We would love to get your contributions into making BlobCity a better database. Sign our contributors agreement to get started.
+We would love to get your contributions into making BlobCity a better database. Use the below link to apply. We will review your Github profile and any past contributions in other open source repositories. If selected you will have to sign our contributors agreement before you get started.
 
-[Review & Sign Contributors Agreement](https://na2.docusign.net/Member/PowerFormSigning.aspx?PowerFormId=6acf52a9-9e7c-43e2-8781-5c9773d2a8b0&v=2&env=na2)
+[Apply to Contribute](https://blobcity.typeform.com/to/UHcXcP)
 
 # Slack
 We love to chat with our customers. Join our Slack channel to stay upto date with the latest happening and ask us any questions you have on the product. Slack is also a good way for you to connect with peer users of BlobCity and to directly interact with the BlobCity development team. 
